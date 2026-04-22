@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #fff8f2;
+  --color-surface-dim: #e0d9d1;
+  --color-surface-bright: #fff8f2;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #faf2ea;
+  --color-surface-container: #f5ede4;
+  --color-surface-container-high: #efe7de;
+  --color-surface-container-highest: #e9e1d9;
+  
+  --color-on-surface: #1e1b16;
+  --color-on-surface-variant: #56423c;
+  --color-inverse-surface: #33302a;
+  --color-inverse-on-surface: #f7efe7;
+  
+  --color-outline: #89726b;
+  --color-outline-variant: #dcc1b8;
+  --color-surface-tint: #9d4324;
+  
+  --color-primary: #9a4021;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #b95837;
+  --color-on-primary-container: #fffbff;
+  --color-inverse-primary: #ffb59d;
+  
+  --color-secondary: #48654c;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #c7e8c8;
+  --color-on-secondary-container: #4c6a50;
+  
+  --color-tertiary: #745813;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #8f702b;
+  --color-on-tertiary-container: #fffbff;
+  
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  --color-background: #fff8f2;
+  --color-on-background: #1e1b16;
+
+  /* Fonts */
+  --font-display: var(--font-noto-serif);
+  --font-body: var(--font-epilogue);
+  --font-label: var(--font-space-grotesk);
+  --font-quote: var(--font-newsreader);
+
+  --spacing-container-max: 1280px;
+  --spacing-gutter: 24px;
+  --spacing-margin: 40px;
+  --spacing-section-gap: 120px;
+  --spacing-stack-sm: 12px;
+  --spacing-stack-md: 24px;
+}
+
+/* Base styles and Grain Overlay */
+:root {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}
+
+body {
+  font-family: var(--font-body);
+  position: relative;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Grain overlay implementation */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.035; /* 3.5% */
+}
+
+/* Utilities mapping */
+@utility text-display-xl {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+@utility text-display-lg {
+  font-family: var(--font-display);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+@utility text-h1 {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+@utility text-h2 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+@utility text-body-lg {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+@utility text-body-md {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+@utility text-body-sm {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+@utility text-label-mono {
+  font-family: var(--font-label);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.05em;
+}
+
+@utility text-quote-italic {
+  font-family: var(--font-quote);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.5;
+  font-style: italic;
+}
