@@ -7,6 +7,8 @@ import { Info } from "lucide-react";
 
 export default function Menu() {
   const [activeCategory, setActiveCategory] = useState("ALL");
+  const [isVegan, setIsVegan] = useState(false);
+  const [isGF, setIsGF] = useState(false);
 
   const categories = ["ALL", "HOT DRINKS", "BRUNCH", "LIGHT BITES", "PASTRIES", "CAKES"];
 
@@ -73,11 +75,11 @@ export default function Menu() {
           </div>
           <div className="flex items-center gap-[24px] text-label-mono text-[11px] tracking-widest text-on-surface">
             <label className="flex items-center gap-[8px] cursor-pointer">
-              <input type="checkbox" className="w-[14px] h-[14px] border-[#DDD5C6] accent-[#C46D53]" />
+              <input type="checkbox" checked={isVegan} onChange={(e) => setIsVegan(e.target.checked)} className="w-[14px] h-[14px] border-[#DDD5C6] accent-[#C46D53]" />
               VEGAN
             </label>
             <label className="flex items-center gap-[8px] cursor-pointer">
-              <input type="checkbox" className="w-[14px] h-[14px] border-[#DDD5C6] accent-[#C46D53]" />
+              <input type="checkbox" checked={isGF} onChange={(e) => setIsGF(e.target.checked)} className="w-[14px] h-[14px] border-[#DDD5C6] accent-[#C46D53]" />
               GLUTEN-FREE
             </label>
           </div>
@@ -87,7 +89,12 @@ export default function Menu() {
       {/* Menu Grid */}
       <section className="py-[80px] px-[24px]">
         <div className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[24px]">
-          {menuItems.map((item) => (
+          {menuItems.filter(item => {
+            const categoryMatch = activeCategory === "ALL" || item.category === activeCategory;
+            const veganMatch = isVegan ? item.tags.includes("V") : true;
+            const gfMatch = isGF ? item.tags.includes("GF") : true;
+            return categoryMatch && veganMatch && gfMatch;
+          }).map((item) => (
             <div key={item.id} className="bg-white border border-[#DDD5C6] flex flex-col group p-[8px]">
               <div className="aspect-[4/3] relative overflow-hidden bg-[#F9F5EE]">
                 <Image
