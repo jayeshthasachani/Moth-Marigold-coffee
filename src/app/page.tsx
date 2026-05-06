@@ -93,7 +93,7 @@ export default function Home() {
             <span className="hero-sub text-label-mono text-outline uppercase tracking-widest mb-[24px] block">
               Moth & Marigold
             </span>
-            <h1 className="hero-text text-display-xl text-on-surface mb-[24px] overflow-hidden">
+            <h1 className="hero-text text-[40px] md:text-display-xl leading-tight text-on-surface mb-[24px] overflow-hidden">
               <span className="block italic font-light">Slow mornings,</span>
               <span className="block font-semibold">made with care.</span>
             </h1>
@@ -101,16 +101,16 @@ export default function Home() {
               A curated space for specialty coffee, slow-fermented bakes, and
               moments of unhurried intentionality.
             </p>
-            <div className="hero-buttons flex items-center gap-[16px]">
+            <div className="hero-buttons flex flex-wrap items-center gap-[16px]">
               <Link
                 href="/menu"
-                className="bg-primary text-on-primary px-[32px] py-[16px] text-body-sm tracking-[0.05em] uppercase hover:bg-[#A84E32] transition-colors duration-300"
+                className="bg-primary text-on-primary px-[32px] py-[16px] text-body-sm tracking-[0.05em] uppercase hover:bg-[#A84E32] transition-colors duration-300 w-full sm:w-auto text-center"
               >
                 EXPLORE THE MENU
               </Link>
               <Link
                 href="/our-story"
-                className="border border-outline text-on-surface px-[32px] py-[16px] text-body-sm tracking-[0.05em] uppercase hover:bg-surface-dim transition-colors duration-300"
+                className="border border-outline text-on-surface px-[32px] py-[16px] text-body-sm tracking-[0.05em] uppercase hover:bg-surface-dim transition-colors duration-300 w-full sm:w-auto text-center"
               >
                 OUR STORY
               </Link>
@@ -133,16 +133,16 @@ export default function Home() {
       </section>
 
       {/* Story Preview Section */}
-      <section className="py-[120px] px-[24px]">
-        <div className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-[120px] items-center">
-          <div className="relative h-[600px] reveal-up parallax-container">
+      <section className="py-[80px] md:py-[120px] px-[24px]">
+        <div className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-[80px] md:gap-[120px] items-center">
+          <div className="relative h-[400px] md:h-[600px] reveal-up parallax-container">
              <div className="w-4/5 h-4/5 bg-[#e0d9d1] rounded-[12px] absolute top-0 left-0 overflow-hidden">
                 <Image src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?q=80&w=1200&auto=format&fit=crop" alt="Coffee cups" fill className="object-cover scale-[1.2] parallax-bg" />
                 <div className="absolute inset-0 bg-[#48654c]/20"></div>
              </div>
              
              {/* Overlay card */}
-             <div className="absolute bottom-0 right-0 w-2/3 bg-[#f5ede4] p-[40px] shadow-sm z-10 rounded-[12px] border border-[#DDD5C6]">
+             <div className="absolute bottom-[-20px] md:bottom-0 right-0 w-[90%] md:w-2/3 bg-[#f5ede4] p-[24px] md:p-[40px] shadow-sm z-10 rounded-[12px] border border-[#DDD5C6]">
                <p className="text-quote-italic text-on-surface text-center">
                  "A sanctuary for the senses."
                </p>
@@ -248,7 +248,7 @@ export default function Home() {
       </section>
 
       {/* Full width image banner */}
-      <section className="h-[60vh] relative flex items-center justify-center overflow-hidden parallax-container">
+      <section className="h-[40vh] md:h-[60vh] relative flex items-center justify-center overflow-hidden parallax-container">
         <Image src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2000&auto=format&fit=crop" alt="Cafe interior" fill className="object-cover parallax-bg scale-[1.2]" />
         <div className="absolute inset-0 bg-[#56423c]/40"></div>
         <div className="relative z-10 text-center text-[#ffffff] reveal-up">

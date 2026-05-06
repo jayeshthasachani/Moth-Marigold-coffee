@@ -29,7 +29,7 @@ const itemVariants: Variants = {
 
 export default function Footer() {
   return (
-    <footer className="bg-[#1A1814] text-[#F9F5EE] pt-[120px] pb-[40px] px-[24px]">
+    <footer className="bg-[#1A1814] text-[#F9F5EE] pt-[80px] md:pt-[120px] pb-[40px] px-[24px]">
       <motion.div 
         className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-[64px]"
         variants={containerVariants}
@@ -85,7 +85,7 @@ export default function Footer() {
       </motion.div>
       
       <motion.div 
-        className="max-w-[1280px] mx-auto mt-[120px] pt-[24px] border-t border-[#F9F5EE]/10 flex flex-col md:flex-row items-center justify-between text-[12px] text-[#F9F5EE]/60"
+        className="max-w-[1280px] mx-auto mt-[80px] md:mt-[120px] pt-[24px] border-t border-[#F9F5EE]/10 flex flex-col md:flex-row items-center justify-between text-[12px] text-[#F9F5EE]/60 gap-[16px] md:gap-0"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ delay: 0.6, duration: 0.8 }}

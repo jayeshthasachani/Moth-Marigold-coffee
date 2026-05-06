@@ -15,15 +15,15 @@ export default function OurStory() {
           priority
         />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-[24px]">
-          <h1 className="text-display-xl text-white max-w-[800px] font-semibold leading-tight drop-shadow-lg">
+          <h1 className="text-[40px] md:text-display-xl text-white max-w-[800px] font-semibold leading-tight drop-shadow-lg">
             Born from a love of the unhurried morning.
           </h1>
         </div>
       </section>
 
       {/* Section 1 */}
-      <section className="py-[120px] px-[24px] bg-[#FDFBF7]">
-        <div className="max-w-[1000px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-[80px] items-center">
+      <section className="py-[80px] md:py-[120px] px-[24px] bg-[#FDFBF7]">
+        <div className="max-w-[1000px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-[40px] md:gap-[80px] items-center">
           <div className="order-2 md:order-1">
              <h2 className="text-h2 text-on-surface mb-[24px]">It started with a bad cup of coffee.</h2>
              <p className="text-body-md text-on-surface-variant leading-relaxed mb-[16px]">
@@ -44,8 +44,8 @@ export default function OurStory() {
       </section>
 
       {/* Section 2 */}
-      <section className="py-[120px] px-[24px] bg-[#F9F5EE]">
-        <div className="max-w-[1000px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-[80px] items-center">
+      <section className="py-[80px] md:py-[120px] px-[24px] bg-[#F9F5EE]">
+        <div className="max-w-[1000px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-[40px] md:gap-[80px] items-center">
           <div className="flex justify-center">
              <div className="aspect-[4/5] w-full max-w-[400px] bg-white p-[16px] border border-[#DDD5C6] shadow-sm relative">
                 <div className="relative w-full h-full">
@@ -66,7 +66,7 @@ export default function OurStory() {
       </section>
 
       {/* Quote Section */}
-      <section className="py-[120px] px-[24px] bg-[#FDFBF7]">
+      <section className="py-[80px] md:py-[120px] px-[24px] bg-[#FDFBF7]">
         <div className="max-w-[800px] mx-auto text-center flex flex-col items-center">
           <Quote className="text-[#C46D53] mb-[24px]" size={32} />
           <p className="text-[24px] md:text-[32px] font-serif italic text-on-surface mb-[24px] leading-relaxed text-[#56423C]">
@@ -79,14 +79,14 @@ export default function OurStory() {
       </section>
 
       {/* Section 3 */}
-      <section className="py-[120px] px-[24px] bg-[#F9F5EE]">
+      <section className="py-[80px] md:py-[120px] px-[24px] bg-[#F9F5EE]">
         <div className="max-w-[1000px] mx-auto text-center">
           <h2 className="text-h2 text-on-surface mb-[24px]">The space matters too.</h2>
           <p className="text-body-md text-on-surface-variant max-w-[800px] mx-auto leading-relaxed mb-[64px]">
             We designed Moth & Marigold to feel like an extension of your own living room. A place bathed in golden hour light and smelled constantly of roasted cardamom and fresh espresso. Natural materials, acoustic consideration, and deliberate lighting create an atmosphere of immediate calm.
           </p>
           
-          <div className="aspect-[21/9] w-full bg-white p-[16px] border border-[#DDD5C6] shadow-sm relative">
+          <div className="aspect-[16/9] md:aspect-[21/9] w-full bg-white p-[8px] md:p-[16px] border border-[#DDD5C6] shadow-sm relative">
              <div className="relative w-full h-full">
                <Image src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1600&auto=format&fit=crop" alt="Cafe Interior" fill className="object-cover" />
              </div>
@@ -95,7 +95,7 @@ export default function OurStory() {
       </section>
 
       {/* Philosophy Section */}
-      <section className="py-[120px] px-[24px] bg-[#FDFBF7]">
+      <section className="py-[80px] md:py-[120px] px-[24px] bg-[#FDFBF7]">
         <div className="max-w-[1000px] mx-auto">
           <div className="text-center mb-[64px]">
             <h2 className="text-h2 text-on-surface">Our Philosophy</h2>
@@ -134,9 +134,9 @@ export default function OurStory() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-[120px] px-[24px] text-center bg-[#F9F5EE]">
+      <section className="py-[80px] md:py-[120px] px-[24px] text-center bg-[#F9F5EE]">
         <div className="max-w-[800px] mx-auto">
-          <h2 className="text-display-md text-on-surface mb-[16px]">Come and say hello.</h2>
+          <h2 className="text-[32px] md:text-display-md text-on-surface mb-[16px]">Come and say hello.</h2>
           <p className="text-body-md text-on-surface-variant mb-[40px]">
             We'd love to share a cup with you.
           </p>
